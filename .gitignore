@@ -197,3 +197,16 @@ kernel/locking/sa_common_struct.h
 kernel/oplus_cpu
 mm/mm_osvelte
 drivers/base/magtransfer
+# Build artifacts
+out/
+*.o
+*.ko
+*.mod
+*.order
+*.symvers
+*.bin
+*.dtb
+*.img
+arch/arm64/boot/Image*
+# Backups
+*.bak
